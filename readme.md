@@ -119,6 +119,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [Ada](https://ada-lang.io/) - General-purpose, strongly typed, performant, readable and safe language.
 - [Ante](https://antelang.org/) - Low-level functional language for exploring refinement types, lifetime inference, and other fun features. ([Code](https://github.com/jfecher/ante)) ([HN](https://news.ycombinator.com/item?id=31775216)) ([Lobsters](https://lobste.rs/s/02tu4z/ante_low_level_functional_language))
+- [Aria](https://github.com/lei-lu-feng/aria-lang) - Multi-paradigm language with isomorphic multi-style syntax, transactional paragraphs, an effect system, and concurrency channels; specification only, no implementation yet.
 - [C](<http://en.wikipedia.org/wiki/C_(programming_language)>) - General-purpose, imperative, supporting structured programming, lexical variable scope and recursion, while a static type system prevents many unintended operations.
 - [Chaos](https://github.com/chaos-lang/chaos) - Strongly typed, dynamic yet compilable, test-oriented procedural programming language that achieves zero cyclomatic complexity. ([HN](https://news.ycombinator.com/item?id=22940265))
 - [D](https://dlang.org/) - General-purpose programming language with static typing, systems-level access, and C-like syntax.
