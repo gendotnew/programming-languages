@@ -158,6 +158,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Bolt](https://github.com/mukul-rathi/bolt) - Research language with finer-grained concurrency than Rust. ([HN](https://news.ycombinator.com/item?id=23122973))
 - [Boson](https://github.com/Narasimha1997/boson-lang) - Hybrid programming language written in Rust.
 - [Bosque](https://github.com/Microsoft/BosqueLanguage) - Experiment in regularized design for a machine assisted rapid and reliable software development lifecycle. ([HN](https://news.ycombinator.com/item?id=23175280))
+- [Brakvo](https://github.com/shaseypr/Brakvo) - Security-focused programming language with Spanish keywords, a Go interpreter and bytecode VM, and JavaScript/WebAssembly compilation targets, created in Puerto Rico.
 - [Butter](https://github.com/neverRare/butter) - Aims to be a concise and friendly language for building efficient software.
 - [buzz](https://github.com/giann/buzz) - Small/lightweight typed scripting language written in Zig.
 - [Cairo](https://github.com/starkware-libs/cairo-lang) - Programming language for writing provable programs. ([Web](https://www.cairo-lang.org/))
