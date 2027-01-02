@@ -132,6 +132,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Ring](https://github.com/ring-lang/ring) - Innovative and practical general-purpose multi-paradigm language.
 - [Swift](https://github.com/apple/swift) - General-purpose, multi-paradigm, compiled programming language.
 - [TypeScript](https://github.com/Microsoft/TypeScript) - Strict syntactical superset of JavaScript that adds optional static typing to the language.
+- [Unilingua](https://github.com/unaveragetech/unilingua) - English-like syntax with translators to seven languages that must agree on output and errors.
 
 ## Funny
 
